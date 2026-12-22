@@ -2,3 +2,6 @@
 *Troubleshooting.md
 *.md
 /.vscode
+# STM32CubeIDE build output
+Debug/
+Release/
